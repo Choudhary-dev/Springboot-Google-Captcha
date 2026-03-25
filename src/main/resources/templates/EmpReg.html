@@ -1,0 +1,39 @@
+<html xmlns:th="https://www.thymeleaf.org/">
+	
+<head>
+	
+	<title>
+		
+		
+	</title>
+	<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+
+<body>
+	
+ <h3>Employee register form</h3>
+ 
+ <form th:action="@{/employee/save}" method="post" th:object="${employee}">
+	
+
+	 <pre>
+		
+		
+		NAME : <input type="text" th:field="*{name}" />
+		SALARY : <input type="text" th:field="*{salary}" />
+		ADDRESS : <input type="text" th:field="*{addr}"/>
+		
+		<div class="g-recaptcha" data-sitekey="6LcAk5YsAAAAAH-AZbk4zjY23pify6f39S8cao7y"></div>
+
+		<input type="submit" value="Add EMployee">
+	 </pre>	
+	
+	
+	
+ </form>
+ 
+ <span th:text="${message}"></span>
+	
+</body>
+
+</html>

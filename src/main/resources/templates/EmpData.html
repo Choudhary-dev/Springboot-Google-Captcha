@@ -1,0 +1,35 @@
+<html xmlns:th="https://www.thymeleaf.org/">
+	
+<head>
+	
+	<title>
+		
+	</title>
+</head>
+
+<body>
+	
+ <h3>Employee Data</h3>
+ 
+<table>
+	
+	<tr>
+		
+		<th>ID</th>
+		<th>NAME</th>
+		<th>SALARY</th>
+		<th>ADDR</th>
+	</tr>
+	<tr th:each="emp : ${list} ">
+		<td th:text="${emp.id}"></td>
+		<td th:text="${emp.name}"></td>
+		<td th:text="${emp.salary}"></td>
+		<td th:text="${emp.addr}"></td>
+	
+	</tr>
+	
+</table>
+	
+</body>
+
+</html>
